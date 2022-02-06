@@ -1,5 +1,5 @@
 # Diagramme de classe
-![diagramme](https://github.com/Dylan-GIRAULT/Doodle_like/main/blob/wiki/img/db-v3.png)
+![diagramme](https://github.com/Dylan-GIRAULT/Doodle_like/blob/main/wiki/img/db-v3.png)
 # SQL Extrait
 ```
 CREATE TABLE utilisateur (
