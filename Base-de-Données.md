@@ -56,4 +56,4 @@ CREATE TABLE optionsReponseSondage (
 
 # Suite
 
-[Diagrammes Séquence](https://dwarves.iut-fbleau.fr/git/toutain/Projet_Wims_PHP_CI/wiki/Diagrammes+Sequences)
+[Diagrammes Séquence](https://github.com/Dylan-GIRAULT/Doodle_like/wiki/Diagrammes-S%C3%A9quences)
