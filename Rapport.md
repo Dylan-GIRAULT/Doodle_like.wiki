@@ -3,9 +3,6 @@
 * Dylan Girault
 * Guillaume Toutain
 
-## Lien du site de démonstration
-[Site de démonstration](https://dwarves.iut-fbleau.fr/~toutain/wim/projet/)
-
 ## Temps de travail
 
 | Dylan | Guillaume |
@@ -21,7 +18,7 @@
 
 ## Conception
 
-Les schémas de conception peuvent etre visionnées [ici](https://dwarves.iut-fbleau.fr/git/toutain/Projet_Wims_PHP_CI/wiki/Base+de+donn%25C3%25A9es)
+Les schémas de conception peuvent etre visionnées [ici](https://github.com/Dylan-GIRAULT/Doodle_like/wiki/Base-de-Donn%C3%A9es)
 
 ## Particularitées de l'application
 
